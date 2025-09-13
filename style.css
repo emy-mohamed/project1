@@ -1,0 +1,149 @@
+:root {
+    --white_color: #fff
+}
+
+
+/* General Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+* {
+  font-family: "Roboto", sans-serif;
+}
+/* General Styles */
+
+/************* My Library *************/
+.float-right {
+  float: right;
+}
+.float-left {
+  float: left;
+}
+.flex {
+    display: flex;
+}
+.justify-between {
+    justify-content: space-between;
+}
+/************* My Library *************/
+
+#navbar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  color: var(--white_color);
+}
+
+#navbar a {
+  margin: 0 5px;
+  color: #ccc;
+}
+
+#header {
+  width: 100%;
+  height: 80vh;
+  background-image: url(../images/header-background.jpg);
+  background-size: cover;
+  position: relative;
+}
+
+#header .header-body {
+  position: absolute;
+  z-index: 1;
+  top: 28%;
+  left: 20px;
+  color: #e7e4e4;
+}
+
+#header .header-body h1 {
+  font-size: 65px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+#header .header-body h3 {
+  margin: 0;
+}
+
+#header .header-body p {
+  color: #c1bebe;
+  letter-spacing: 4px;
+}
+
+#header .header-body button {
+  background-color: #cd385a;
+  border: 0;
+  padding: 6px 10px;
+  font-size: 10px;
+  color: var(--white_color);
+  border-radius: 13px;
+}
+
+#header .header-img {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  bottom: -77px;
+  left: 50%;
+  border-radius: 50%;
+  border: 5px solid var(--white_color);
+  transform: translateX(-50%);
+}
+
+#header .cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/************* Menu Styling *************/
+#menu {
+  padding: 30px 10px;
+  box-shadow: 0 4px 8px 0 rgb(0 0 0 / 7%), 0 6px 20px 0 rgb(0 0 0 / 6%);
+  line-height: 0.2;
+}
+#menu a {
+  margin: 0 10px;
+  font-weight: bold;
+  color: #333;
+  font-size: 13px;
+}
+#menu a.active,
+#menu a:hover {
+  color: #bc3353;
+}
+/************* Menu Styling *************/
+
+/************* Content Styling *************/
+#content {
+    padding: 10px 20px
+}
+/************* Content Styling *************/
+
+
+
+
+
+.one {
+}
+
+.two {
+  text-align: center;
+}
+.three {
+  text-align: right;
+}
+.one:hover {
+  color: #cd385a;
+}
+.two:hover {
+  color: #cd385a;
+}
+.three:hover {
+  color: #cd385a;
+}
